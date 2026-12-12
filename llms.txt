@@ -1,0 +1,17 @@
+# Skribly Feedback
+
+> A public roadmap and voting on ideas, linked to Tracker issues.
+
+State: In development. It has no release date: it opens when it is ready.
+
+## Pages
+
+- [English](https://feedback.skribly.pl/)
+- [Polski](https://feedback.skribly.pl/pl/)
+
+## Skribly
+
+Skribly is an open ecosystem of tools, integrations and apps around AI agents and models, on shared foundations. It is a private, non-commercial project of five co-authors, now open source.
+
+- [skribly.pl](https://skribly.pl/llms.txt): the index of the whole Skribly ecosystem for language models.
+- [docs.skribly.pl](https://docs.skribly.pl/llms.txt): the documentation of the Skribly products for language models.
